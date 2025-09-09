@@ -1,8 +1,12 @@
 *** Settings ***
 Library  SeleniumLibrary
 
-Resource  ../../Channelbay_pro/Channelbay_Keywords_file.robot
-Resource  ../../Channelbay_pro/Channelbay_Variables.robot
+#Resource  ../../Channelbay_pro/Channelbay_Keywords_file.robot
+#Resource  ../../Channelbay_pro/Channelbay_Variables.robot
+
+Resource   ../Resources/Channelbay_Keywords_file.robot
+Resource   ../Resources/Channelbay_Variables.robot
+
 
 
 *** Test Cases ***

@@ -6,6 +6,7 @@ Library  SeleniumLibrary
 
 Resource  ../Resources/Channelbay_Keywords_file.robot
 Resource  ../Resources/Channelbay_Variables.robot
+
 *** Test Cases ***
 
 Test1
