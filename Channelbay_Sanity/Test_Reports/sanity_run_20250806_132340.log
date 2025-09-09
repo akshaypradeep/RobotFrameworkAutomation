@@ -1,0 +1,120 @@
+2025-08-06 13:23:40,208 - INFO - ============================================================
+2025-08-06 13:23:40,208 - INFO - STARTING DAILY SANITY TEST AUTOMATION
+2025-08-06 13:23:40,208 - INFO - ============================================================
+2025-08-06 13:23:40,208 - INFO - Timestamp: 2025-08-06 13:23:40
+2025-08-06 13:23:40,208 - INFO - Environments: ['channelbay.estoreautomate.com', 'channelbay2.estoreautomate.com', 'app.channelbay.io', 'prodtest.channelbay.io']
+2025-08-06 13:23:40,208 - INFO - Test files: 11 test suites
+2025-08-06 13:23:40,208 - INFO - Total expected test runs: 44
+2025-08-06 13:23:40,208 - INFO - 
+==================================================
+2025-08-06 13:23:40,208 - INFO - ENVIRONMENT: channelbay.estoreautomate.com
+2025-08-06 13:23:40,208 - INFO - URL: https://channelbay.estoreautomate.com
+2025-08-06 13:23:40,208 - INFO - ==================================================
+2025-08-06 13:23:40,208 - INFO - Running TC_001: sign_up_flow on channelbay.estoreautomate.com
+2025-08-06 13:24:34,355 - INFO - ✗ TC_001: FAIL
+2025-08-06 13:24:34,355 - INFO - Running TC_002: Verify_all_modules on channelbay.estoreautomate.com
+2025-08-06 13:25:47,713 - INFO - ✓ TC_002: PASS
+2025-08-06 13:25:47,714 - INFO - Running TC_003: Customer_flow_Billing_Shipping_different on channelbay.estoreautomate.com
+2025-08-06 13:26:38,433 - INFO - ✓ TC_003: PASS
+2025-08-06 13:26:38,433 - INFO - Running TC_004: Add_Product_Multivariant_With_Multiple_Options on channelbay.estoreautomate.com
+2025-08-06 13:27:30,231 - INFO - ✗ TC_004: FAIL
+2025-08-06 13:27:30,231 - INFO - Running TC_005: order_creation_flow on channelbay.estoreautomate.com
+2025-08-06 13:28:43,073 - INFO - ✗ TC_005: FAIL
+2025-08-06 13:28:43,074 - INFO - Running TC_006: Create_return_flow on channelbay.estoreautomate.com
+2025-08-06 13:30:02,533 - INFO - ✓ TC_006: PASS
+2025-08-06 13:30:02,533 - INFO - Running TC_007: Return_Refund_flow on channelbay.estoreautomate.com
+2025-08-06 13:31:18,356 - INFO - ✗ TC_007: FAIL
+2025-08-06 13:31:18,356 - INFO - Running TC_008: Two_Variant_mapping on channelbay.estoreautomate.com
+2025-08-06 13:34:16,311 - INFO - ✓ TC_008: PASS
+2025-08-06 13:34:16,311 - INFO - Running TC_009: Supplier_flow on channelbay.estoreautomate.com
+2025-08-06 13:35:39,974 - INFO - ✓ TC_009: PASS
+2025-08-06 13:35:39,975 - INFO - Running TC_010: Create_Purchase_orders on channelbay.estoreautomate.com
+2025-08-06 13:36:52,000 - INFO - ✓ TC_010: PASS
+2025-08-06 13:36:52,000 - INFO - Running TC_011: Purchase_order_Receive_flow on channelbay.estoreautomate.com
+2025-08-06 13:38:16,001 - INFO - ✓ TC_011: PASS
+2025-08-06 13:38:16,001 - INFO - 
+==================================================
+2025-08-06 13:38:16,001 - INFO - ENVIRONMENT: channelbay2.estoreautomate.com
+2025-08-06 13:38:16,001 - INFO - URL: https://channelbay2.estoreautomate.com
+2025-08-06 13:38:16,001 - INFO - ==================================================
+2025-08-06 13:38:16,001 - INFO - Running TC_012: sign_up_flow on channelbay2.estoreautomate.com
+2025-08-06 13:39:07,272 - INFO - ✗ TC_012: FAIL
+2025-08-06 13:39:07,273 - INFO - Running TC_013: Verify_all_modules on channelbay2.estoreautomate.com
+2025-08-06 13:40:21,023 - INFO - ✓ TC_013: PASS
+2025-08-06 13:40:21,023 - INFO - Running TC_014: Customer_flow_Billing_Shipping_different on channelbay2.estoreautomate.com
+2025-08-06 13:41:16,238 - INFO - ✓ TC_014: PASS
+2025-08-06 13:41:16,239 - INFO - Running TC_015: Add_Product_Multivariant_With_Multiple_Options on channelbay2.estoreautomate.com
+2025-08-06 13:42:11,245 - INFO - ✗ TC_015: FAIL
+2025-08-06 13:42:11,245 - INFO - Running TC_016: order_creation_flow on channelbay2.estoreautomate.com
+2025-08-06 13:43:25,336 - INFO - ✗ TC_016: FAIL
+2025-08-06 13:43:25,336 - INFO - Running TC_017: Create_return_flow on channelbay2.estoreautomate.com
+2025-08-06 13:44:46,086 - INFO - ✓ TC_017: PASS
+2025-08-06 13:44:46,086 - INFO - Running TC_018: Return_Refund_flow on channelbay2.estoreautomate.com
+2025-08-06 13:45:58,172 - INFO - ✗ TC_018: FAIL
+2025-08-06 13:45:58,172 - INFO - Running TC_019: Two_Variant_mapping on channelbay2.estoreautomate.com
+2025-08-06 13:48:57,158 - INFO - ✓ TC_019: PASS
+2025-08-06 13:48:57,158 - INFO - Running TC_020: Supplier_flow on channelbay2.estoreautomate.com
+2025-08-06 13:50:23,737 - INFO - ✓ TC_020: PASS
+2025-08-06 13:50:23,737 - INFO - Running TC_021: Create_Purchase_orders on channelbay2.estoreautomate.com
+2025-08-06 13:51:35,578 - INFO - ✓ TC_021: PASS
+2025-08-06 13:51:35,578 - INFO - Running TC_022: Purchase_order_Receive_flow on channelbay2.estoreautomate.com
+2025-08-06 13:53:03,264 - INFO - ✓ TC_022: PASS
+2025-08-06 13:53:03,264 - INFO - 
+==================================================
+2025-08-06 13:53:03,264 - INFO - ENVIRONMENT: app.channelbay.io
+2025-08-06 13:53:03,264 - INFO - URL: https://app.channelbay.io
+2025-08-06 13:53:03,264 - INFO - ==================================================
+2025-08-06 13:53:03,265 - INFO - Running TC_023: sign_up_flow on app.channelbay.io
+2025-08-06 13:53:53,958 - INFO - ✗ TC_023: FAIL
+2025-08-06 13:53:53,958 - INFO - Running TC_024: Verify_all_modules on app.channelbay.io
+2025-08-06 13:55:09,192 - INFO - ✓ TC_024: PASS
+2025-08-06 13:55:09,193 - INFO - Running TC_025: Customer_flow_Billing_Shipping_different on app.channelbay.io
+2025-08-06 13:56:05,826 - INFO - ✓ TC_025: PASS
+2025-08-06 13:56:05,826 - INFO - Running TC_026: Add_Product_Multivariant_With_Multiple_Options on app.channelbay.io
+2025-08-06 13:57:04,995 - INFO - ✗ TC_026: FAIL
+2025-08-06 13:57:04,996 - INFO - Running TC_027: order_creation_flow on app.channelbay.io
+2025-08-06 13:58:16,943 - INFO - ✗ TC_027: FAIL
+2025-08-06 13:58:16,943 - INFO - Running TC_028: Create_return_flow on app.channelbay.io
+2025-08-06 13:59:36,934 - INFO - ✓ TC_028: PASS
+2025-08-06 13:59:36,935 - INFO - Running TC_029: Return_Refund_flow on app.channelbay.io
+2025-08-06 14:00:51,592 - INFO - ✗ TC_029: FAIL
+2025-08-06 14:00:51,592 - INFO - Running TC_030: Two_Variant_mapping on app.channelbay.io
+2025-08-06 14:03:09,265 - INFO - ✗ TC_030: FAIL
+2025-08-06 14:03:09,265 - INFO - Running TC_031: Supplier_flow on app.channelbay.io
+2025-08-06 14:04:33,239 - INFO - ✓ TC_031: PASS
+2025-08-06 14:04:33,239 - INFO - Running TC_032: Create_Purchase_orders on app.channelbay.io
+2025-08-06 14:05:46,926 - INFO - ✓ TC_032: PASS
+2025-08-06 14:05:46,927 - INFO - Running TC_033: Purchase_order_Receive_flow on app.channelbay.io
+2025-08-06 14:07:16,950 - INFO - ✓ TC_033: PASS
+2025-08-06 14:07:16,950 - INFO - 
+==================================================
+2025-08-06 14:07:16,950 - INFO - ENVIRONMENT: prodtest.channelbay.io
+2025-08-06 14:07:16,950 - INFO - URL: https://prodtest.channelbay.io/
+2025-08-06 14:07:16,950 - INFO - ==================================================
+2025-08-06 14:07:16,950 - INFO - Running TC_034: sign_up_flow on prodtest.channelbay.io
+2025-08-06 14:08:07,710 - INFO - ✗ TC_034: FAIL
+2025-08-06 14:08:07,711 - INFO - Running TC_035: Verify_all_modules on prodtest.channelbay.io
+2025-08-06 14:09:18,470 - INFO - ✓ TC_035: PASS
+2025-08-06 14:09:18,470 - INFO - Running TC_036: Customer_flow_Billing_Shipping_different on prodtest.channelbay.io
+2025-08-06 14:10:14,638 - INFO - ✓ TC_036: PASS
+2025-08-06 14:10:14,638 - INFO - Running TC_037: Add_Product_Multivariant_With_Multiple_Options on prodtest.channelbay.io
+2025-08-06 14:11:11,415 - INFO - ✗ TC_037: FAIL
+2025-08-06 14:11:11,415 - INFO - Running TC_038: order_creation_flow on prodtest.channelbay.io
+2025-08-06 14:12:23,434 - INFO - ✗ TC_038: FAIL
+2025-08-06 14:12:23,434 - INFO - Running TC_039: Create_return_flow on prodtest.channelbay.io
+2025-08-06 14:13:45,873 - INFO - ✓ TC_039: PASS
+2025-08-06 14:13:45,873 - INFO - Running TC_040: Return_Refund_flow on prodtest.channelbay.io
+2025-08-06 14:15:01,117 - INFO - ✗ TC_040: FAIL
+2025-08-06 14:15:01,117 - INFO - Running TC_041: Two_Variant_mapping on prodtest.channelbay.io
+2025-08-06 14:17:16,840 - INFO - ✗ TC_041: FAIL
+2025-08-06 14:17:16,841 - INFO - Running TC_042: Supplier_flow on prodtest.channelbay.io
+2025-08-06 14:18:56,797 - INFO - ✓ TC_042: PASS
+2025-08-06 14:18:56,797 - INFO - Running TC_043: Create_Purchase_orders on prodtest.channelbay.io
+2025-08-06 14:20:37,186 - INFO - ✓ TC_043: PASS
+2025-08-06 14:20:37,186 - INFO - Running TC_044: Purchase_order_Receive_flow on prodtest.channelbay.io
+2025-08-06 14:22:17,062 - INFO - ✗ TC_044: FAIL
+2025-08-06 14:22:17,062 - INFO - 
+============================================================
+2025-08-06 14:22:17,062 - INFO - ALL TESTS COMPLETED
+2025-08-06 14:22:17,062 - INFO - ============================================================
+2025-08-06 14:22:17,324 - INFO - Excel report generated: Test_Reports/Daily_Sanity_Report_20250806_142217.xlsx

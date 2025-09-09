@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.1.1 (Python 3.7.17 on linux)" generated="20250806 13:44:46.193" rpa="false" schemaversion="4">
+<suite id="s1" name="Return_Refund_flow on channelbay2.estoreautomate.com" source="/home/akshay/PycharmProjects/pythonProject2/Channelbay_Sanity/Returns/Return_Refund_flow.robot">
+<test id="s1-t1" name="Test1" line="10">
+<kw name="Verify URL Is Accessible -Launch Browser" library="Channelbay_Keywords_file">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20250806 13:44:46.373" level="INFO">Opening browser 'chrome' to base url 'https://app.channelbay.io'.</msg>
+<status status="PASS" starttime="20250806 13:44:46.373" endtime="20250806 13:44:52.607"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20250806 13:44:52.608" endtime="20250806 13:44:52.628"/>
+</kw>
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>${UserName}</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20250806 13:44:52.629" endtime="20250806 13:44:52.673"/>
+</kw>
+<status status="PASS" starttime="20250806 13:44:46.372" endtime="20250806 13:44:52.673"/>
+</kw>
+<status status="PASS" starttime="20250806 13:44:46.372" endtime="20250806 13:44:52.673"/>
+</test>
+<test id="s1-t2" name="Test2" line="14">
+<kw name="Verify Login Functionality--Login Page" library="Channelbay_Keywords_file">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${UserName}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 13:44:52.676" level="INFO">Typing text 'akshaytestlabs@gmail.com' into text field '//*[@id="merchant_login"]'.</msg>
+<status status="PASS" starttime="20250806 13:44:52.675" endtime="20250806 13:44:52.772"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Paswrd_Element}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 13:44:52.773" level="INFO">Typing text 'Shreerama@06' into text field '//*[@id="merchant_password"]'.</msg>
+<status status="PASS" starttime="20250806 13:44:52.772" endtime="20250806 13:44:52.896"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>${Login}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250806 13:44:52.898" level="INFO">Clicking button '//input[@name="commit"]'.</msg>
+<status status="PASS" starttime="20250806 13:44:52.897" endtime="20250806 13:44:53.043"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:44:56.044" level="INFO">Slept 3 seconds</msg>
+<status status="PASS" starttime="20250806 13:44:53.044" endtime="20250806 13:44:56.045"/>
+</kw>
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>${Dashboard_home}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20250806 13:44:56.046" endtime="20250806 13:45:04.486"/>
+</kw>
+<status status="PASS" starttime="20250806 13:44:52.674" endtime="20250806 13:45:04.486"/>
+</kw>
+<status status="PASS" starttime="20250806 13:44:52.674" endtime="20250806 13:45:04.487"/>
+</test>
+<test id="s1-t3" name="Test3" line="18">
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:07.488" level="INFO">Slept 3 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:04.488" endtime="20250806 13:45:07.489"/>
+</kw>
+<kw name="Verify the cancel onboarding" library="Channelbay_Keywords_file">
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>${Close_onboard}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:07.493" level="INFO">Clicking button 'xpath=//button[@class="shepherd-cancel-icon"]'.</msg>
+<status status="PASS" starttime="20250806 13:45:07.492" endtime="20250806 13:45:07.659"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:12.660" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:07.659" endtime="20250806 13:45:12.660"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>${Confirm_Close_onboard}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:12.663" level="INFO">Clicking button 'xpath=//button[contains(text(),"OK")]'.</msg>
+<status status="PASS" starttime="20250806 13:45:12.661" endtime="20250806 13:45:12.806"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:17.808" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:12.807" endtime="20250806 13:45:17.808"/>
+</kw>
+<status status="PASS" starttime="20250806 13:45:07.490" endtime="20250806 13:45:17.808"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:22.810" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:17.809" endtime="20250806 13:45:22.811"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Return}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:22.813" level="INFO">Clicking element '//*[@title="Returns"]'.</msg>
+<status status="PASS" starttime="20250806 13:45:22.812" endtime="20250806 13:45:22.898"/>
+</kw>
+<kw name="Verify the Return_flow" library="Channelbay_Keywords_file">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Return}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:22.900" level="INFO">Clicking element '//*[@title="Returns"]'.</msg>
+<status status="PASS" starttime="20250806 13:45:22.899" endtime="20250806 13:45:22.975"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:27.976" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:22.975" endtime="20250806 13:45:27.977"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Create_Return}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:27.979" level="INFO">Clicking element 'xpath=//*[contains(text(),'Create Return')]'.</msg>
+<status status="PASS" starttime="20250806 13:45:27.977" endtime="20250806 13:45:28.092"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:33.093" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:28.092" endtime="20250806 13:45:33.094"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Return_Search_orderInput}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:33.096" level="INFO">Clicking element 'xpath=//*[@id="searchOrderInput"]'.</msg>
+<status status="PASS" starttime="20250806 13:45:33.094" endtime="20250806 13:45:33.220"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:36.221" level="INFO">Slept 3 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:33.220" endtime="20250806 13:45:36.222"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>(${Return_Select_Order})[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:36.224" level="INFO">Clicking element '(//*[@class="dropdown-item w-full"])[1]'.</msg>
+<status status="PASS" starttime="20250806 13:45:36.222" endtime="20250806 13:45:36.338"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:39.339" level="INFO">Slept 3 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:36.338" endtime="20250806 13:45:39.340"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>(${Qty TO Return})[1]</arg>
+<arg>2</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:39.343" level="INFO">Typing text '2' into text field '(//*[@id="return_return_line_items_attributes_0_returned_quantity"])[1]'.</msg>
+<status status="PASS" starttime="20250806 13:45:39.341" endtime="20250806 13:45:39.475"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:42.476" level="INFO">Slept 3 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:39.475" endtime="20250806 13:45:42.476"/>
+</kw>
+<kw name="Select From List By Index" library="SeleniumLibrary">
+<arg>(${Return_reason})[1]</arg>
+<arg>1</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<msg timestamp="20250806 13:45:42.479" level="INFO">Selecting options from selection list '(//*[@class="form-control quantity-input radius-sm bg-white js-return-reason"])[1]' by index 1.</msg>
+<status status="PASS" starttime="20250806 13:45:42.477" endtime="20250806 13:45:42.677"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:47.678" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:42.677" endtime="20250806 13:45:47.678"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Save}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:47.681" level="INFO">Clicking element '//*[@value="Save"]'.</msg>
+<status status="PASS" starttime="20250806 13:45:47.679" endtime="20250806 13:45:47.820"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:52.821" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:47.820" endtime="20250806 13:45:52.822"/>
+</kw>
+<status status="PASS" starttime="20250806 13:45:22.899" endtime="20250806 13:45:52.823"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 13:45:57.825" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 13:45:52.823" endtime="20250806 13:45:57.825"/>
+</kw>
+<kw name="Verify Refund_process_flow" library="Channelbay_Keywords_file">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>(${Return_Filter_Return_Status})</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 13:45:57.830" level="INFO">Clicking element '(//*[@data-tab="return status"])'.</msg>
+<msg timestamp="20250806 13:45:58.016" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20250806 13:45:58.016" level="FAIL">Element with locator '(//*[@data-tab="return status"])' not found.</msg>
+<status status="FAIL" starttime="20250806 13:45:57.827" endtime="20250806 13:45:58.017"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Select Checkbox" library="SeleniumLibrary">
+<arg>(${Return_Status_Filter_Options}) [1]</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>(${Filter_Apply})[2]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Return_order_value}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Create_Refund}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>${Item_discardable_checkbox}</arg>
+<arg>timeout=20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Select Checkbox" library="SeleniumLibrary">
+<arg>${Item_discardable_checkbox}</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Resalable_Quantity}</arg>
+<arg>3</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.018"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.018" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Discardable_Quantity}</arg>
+<arg>1</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Edit}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Select From List By Index" library="SeleniumLibrary">
+<arg>${Return_Payment_method}</arg>
+<arg>2</arg>
+<doc>Selects options from selection list ``locator`` by ``indexes``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Save_Payment_method}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>(${Create_Refund})[2]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${CONFIRM_OK}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.019"/>
+</kw>
+<status status="FAIL" starttime="20250806 13:45:57.826" endtime="20250806 13:45:58.019"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" starttime="20250806 13:45:58.019" endtime="20250806 13:45:58.020"/>
+</kw>
+<status status="FAIL" starttime="20250806 13:45:04.487" endtime="20250806 13:45:58.020">Element with locator '(//*[@data-tab="return status"])' not found.</status>
+</test>
+<test id="s1-t4" name="Test4" line="29">
+<kw name="Close the Browser" library="Channelbay_Keywords_file">
+<kw name="Close Browser" library="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20250806 13:45:58.021" endtime="20250806 13:45:58.103"/>
+</kw>
+<status status="PASS" starttime="20250806 13:45:58.020" endtime="20250806 13:45:58.103"/>
+</kw>
+<status status="PASS" starttime="20250806 13:45:58.020" endtime="20250806 13:45:58.103"/>
+</test>
+<status status="FAIL" starttime="20250806 13:44:46.193" endtime="20250806 13:45:58.104"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="3" fail="1" skip="0" id="s1" name="Return_Refund_flow on channelbay2.estoreautomate.com">Return_Refund_flow on channelbay2.estoreautomate.com</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.1.1 (Python 3.7.17 on linux)" generated="20250806 14:09:18.573" rpa="false" schemaversion="4">
+<suite id="s1" name="Customer_flow_Billing_Shipping_different on prodtest.channelbay.io" source="/home/akshay/PycharmProjects/pythonProject2/Channelbay_Sanity/Customers/Customer_flow_Billing_Shipping_different.robot">
+<test id="s1-t1" name="Test1" line="10">
+<kw name="Verify URL Is Accessible -Launch Browser" library="Channelbay_Keywords_file">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20250806 14:09:18.751" level="INFO">Opening browser 'chrome' to base url 'https://app.channelbay.io'.</msg>
+<status status="PASS" starttime="20250806 14:09:18.751" endtime="20250806 14:09:24.983"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20250806 14:09:24.984" endtime="20250806 14:09:25.014"/>
+</kw>
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>${UserName}</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20250806 14:09:25.015" endtime="20250806 14:09:25.061"/>
+</kw>
+<status status="PASS" starttime="20250806 14:09:18.751" endtime="20250806 14:09:25.062"/>
+</kw>
+<status status="PASS" starttime="20250806 14:09:18.750" endtime="20250806 14:09:25.062"/>
+</test>
+<test id="s1-t2" name="Test2" line="14">
+<kw name="Verify Login Functionality--Login Page" library="Channelbay_Keywords_file">
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${UserName}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:09:25.065" level="INFO">Typing text 'akshaytestlabs@gmail.com' into text field '//*[@id="merchant_login"]'.</msg>
+<status status="PASS" starttime="20250806 14:09:25.065" endtime="20250806 14:09:25.213"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Paswrd_Element}</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:09:25.214" level="INFO">Typing text 'Shreerama@06' into text field '//*[@id="merchant_password"]'.</msg>
+<status status="PASS" starttime="20250806 14:09:25.213" endtime="20250806 14:09:25.365"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>${Login}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250806 14:09:25.367" level="INFO">Clicking button '//input[@name="commit"]'.</msg>
+<status status="PASS" starttime="20250806 14:09:25.365" endtime="20250806 14:09:39.386"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 14:09:42.388" level="INFO">Slept 3 seconds</msg>
+<status status="PASS" starttime="20250806 14:09:39.387" endtime="20250806 14:09:42.388"/>
+</kw>
+<kw name="Wait Until Page Contains Element" library="SeleniumLibrary">
+<arg>${Dashboard_home}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" starttime="20250806 14:09:42.389" endtime="20250806 14:09:42.415"/>
+</kw>
+<status status="PASS" starttime="20250806 14:09:25.064" endtime="20250806 14:09:42.415"/>
+</kw>
+<status status="PASS" starttime="20250806 14:09:25.063" endtime="20250806 14:09:42.415"/>
+</test>
+<test id="s1-t3" name="Test3" line="18">
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 14:09:47.417" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 14:09:42.416" endtime="20250806 14:09:47.418"/>
+</kw>
+<kw name="Verify the cancel onboarding" library="Channelbay_Keywords_file">
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>${Close_onboard}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250806 14:09:47.421" level="INFO">Clicking button 'xpath=//button[@class="shepherd-cancel-icon"]'.</msg>
+<status status="PASS" starttime="20250806 14:09:47.419" endtime="20250806 14:09:47.579"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 14:09:52.581" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 14:09:47.580" endtime="20250806 14:09:52.581"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>${Confirm_Close_onboard}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<msg timestamp="20250806 14:09:52.584" level="INFO">Clicking button 'xpath=//button[contains(text(),"OK")]'.</msg>
+<status status="PASS" starttime="20250806 14:09:52.582" endtime="20250806 14:09:52.734"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 14:09:57.736" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 14:09:52.735" endtime="20250806 14:09:57.736"/>
+</kw>
+<status status="PASS" starttime="20250806 14:09:47.418" endtime="20250806 14:09:57.737"/>
+</kw>
+<kw name="Verify the Create Customer flow-Shipping address not same as Billing addess" library="Channelbay_Keywords_file">
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Customers}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 14:09:57.740" level="INFO">Clicking element '//*[@title="Customers"]'.</msg>
+<status status="PASS" starttime="20250806 14:09:57.738" endtime="20250806 14:09:57.860"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 14:10:02.861" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 14:09:57.861" endtime="20250806 14:10:02.862"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Add_Customer}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:02.864" level="INFO">Clicking element 'xpath=//*[contains(text(),'Add Customer')]'.</msg>
+<status status="PASS" starttime="20250806 14:10:02.862" endtime="20250806 14:10:02.981"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>3</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 14:10:05.982" level="INFO">Slept 3 seconds</msg>
+<status status="PASS" starttime="20250806 14:10:02.982" endtime="20250806 14:10:05.983"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${first_name}</arg>
+<arg>${first_name_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:05.986" level="INFO">Typing text 'Sujay' into text field '//input[@id='first_name']'.</msg>
+<status status="PASS" starttime="20250806 14:10:05.983" endtime="20250806 14:10:06.146"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${last_name}</arg>
+<arg>${last_name_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:06.148" level="INFO">Typing text 'Ram' into text field '//input[@id='last_name']'.</msg>
+<status status="PASS" starttime="20250806 14:10:06.147" endtime="20250806 14:10:06.290"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${email}</arg>
+<arg>${email_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:06.292" level="INFO">Typing text 'sujaykrushna@gmail.com' into text field '//input[@id='email']'.</msg>
+<status status="PASS" starttime="20250806 14:10:06.290" endtime="20250806 14:10:06.464"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${phone_number}</arg>
+<arg>${phone_number_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:06.466" level="INFO">Typing text '8090674523' into text field '//input[@id='phone']'.</msg>
+<status status="PASS" starttime="20250806 14:10:06.465" endtime="20250806 14:10:06.622"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${company_name}</arg>
+<arg>${company_name_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:06.624" level="INFO">Typing text 'HKM Pvt Ltd' into text field '//input[@id='company']'.</msg>
+<status status="PASS" starttime="20250806 14:10:06.623" endtime="20250806 14:10:06.747"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${address_line_1}</arg>
+<arg>${address_line_1_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:06.748" level="INFO">Typing text '12-4' into text field '//input[@id='address_line_1']'.</msg>
+<status status="PASS" starttime="20250806 14:10:06.747" endtime="20250806 14:10:06.891"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${address_line_2}</arg>
+<arg>${address_line_2_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:06.892" level="INFO">Typing text 'ABV Road' into text field '//input[@id='address_line_2']'.</msg>
+<status status="PASS" starttime="20250806 14:10:06.891" endtime="20250806 14:10:06.979"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${country}</arg>
+<arg>${country_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:06.980" level="INFO">Typing text 'India' into text field '//input[@id='country']'.</msg>
+<status status="PASS" starttime="20250806 14:10:06.979" endtime="20250806 14:10:07.085"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${shipping_zip}</arg>
+<arg>${shipping_zip_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:07.086" level="INFO">Typing text '560006' into text field '//input[@id='shipping_zip']'.</msg>
+<status status="PASS" starttime="20250806 14:10:07.085" endtime="20250806 14:10:07.207"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${city}</arg>
+<arg>${city_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:07.207" level="INFO">Typing text 'Bengaluru' into text field '//input[@id='city']'.</msg>
+<status status="PASS" starttime="20250806 14:10:07.207" endtime="20250806 14:10:07.329"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${state}</arg>
+<arg>${state_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:07.330" level="INFO">Typing text 'Karnataka' into text field '//input[@id='state']'.</msg>
+<status status="PASS" starttime="20250806 14:10:07.330" endtime="20250806 14:10:07.451"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Billing_address_line1}</arg>
+<arg>${Billing_address_line1_txt}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:07.452" level="INFO">Typing text 'No. 34, Shreekanakadhara flats' into text field '//input[@id="billing_address_line_1"]'.</msg>
+<status status="PASS" starttime="20250806 14:10:07.451" endtime="20250806 14:10:07.556"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Billing_address_line2}</arg>
+<arg>${Billing_address_line2_txt}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:07.557" level="INFO">Typing text 'Sheshashayana Road' into text field '//input[@id="billing_address_line_2"]'.</msg>
+<status status="PASS" starttime="20250806 14:10:07.557" endtime="20250806 14:10:07.666"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Billing_Country}</arg>
+<arg>${Billing_Country_txt}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:07.667" level="INFO">Typing text 'India' into text field '//input[@id="billing_country"]'.</msg>
+<status status="PASS" starttime="20250806 14:10:07.666" endtime="20250806 14:10:07.728"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Billing_State}</arg>
+<arg>${Billing_State_txt}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:07.728" level="INFO">Typing text 'Karnataka' into text field '//input[@id="billing_state"]'.</msg>
+<status status="PASS" starttime="20250806 14:10:07.728" endtime="20250806 14:10:07.804"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Billing_Pincode}</arg>
+<arg>${Billing_Pincode_txt}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:07.804" level="INFO">Typing text '560004' into text field '//input[@id="billing_zip"]'.</msg>
+<status status="PASS" starttime="20250806 14:10:07.804" endtime="20250806 14:10:07.911"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${Billing_City}</arg>
+<arg>${Billing_City_txt}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:07.911" level="INFO">Typing text 'Bengaluru' into text field '//input[@id="billing_city"]'.</msg>
+<status status="PASS" starttime="20250806 14:10:07.911" endtime="20250806 14:10:08.014"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>${customer_notes_customer}</arg>
+<arg>${customer_notes_val}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:08.014" level="INFO">Typing text 'New Customer' into text field '//input[@id='customer_note']'.</msg>
+<status status="PASS" starttime="20250806 14:10:08.014" endtime="20250806 14:10:08.075"/>
+</kw>
+<kw name="Click Element" library="SeleniumLibrary">
+<arg>${Save}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<msg timestamp="20250806 14:10:08.075" level="INFO">Clicking element '//*[@value="Save"]'.</msg>
+<status status="PASS" starttime="20250806 14:10:08.075" endtime="20250806 14:10:09.501"/>
+</kw>
+<kw name="Sleep" library="BuiltIn">
+<arg>5</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<msg timestamp="20250806 14:10:14.501" level="INFO">Slept 5 seconds</msg>
+<status status="PASS" starttime="20250806 14:10:09.501" endtime="20250806 14:10:14.502"/>
+</kw>
+<status status="PASS" starttime="20250806 14:09:57.737" endtime="20250806 14:10:14.503"/>
+</kw>
+<status status="PASS" starttime="20250806 14:09:42.416" endtime="20250806 14:10:14.503"/>
+</test>
+<test id="s1-t4" name="Test4" line="23">
+<kw name="Close the Browser" library="Channelbay_Keywords_file">
+<kw name="Close Browser" library="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20250806 14:10:14.506" endtime="20250806 14:10:14.582"/>
+</kw>
+<status status="PASS" starttime="20250806 14:10:14.505" endtime="20250806 14:10:14.582"/>
+</kw>
+<status status="PASS" starttime="20250806 14:10:14.504" endtime="20250806 14:10:14.582"/>
+</test>
+<status status="PASS" starttime="20250806 14:09:18.574" endtime="20250806 14:10:14.583"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="4" fail="0" skip="0" id="s1" name="Customer_flow_Billing_Shipping_different on prodtest.channelbay.io">Customer_flow_Billing_Shipping_different on prodtest.channelbay.io</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

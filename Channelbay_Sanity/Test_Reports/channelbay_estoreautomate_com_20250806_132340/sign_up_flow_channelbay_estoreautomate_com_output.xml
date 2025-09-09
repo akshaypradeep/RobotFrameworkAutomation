@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.1.1 (Python 3.7.17 on linux)" generated="20250806 13:23:40.311" rpa="false" schemaversion="4">
+<suite id="s1" name="sign_up_flow on channelbay.estoreautomate.com" source="/home/akshay/PycharmProjects/pythonProject2/Channelbay_Sanity/Signup/sign_up_flow.robot">
+<test id="s1-t1" name="TC001: Verify Sign Up Flow" line="15">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20250806 13:23:40.490" level="INFO">Opening browser 'chrome' to base url 'https://channelbay.estoreautomate.com'.</msg>
+<status status="PASS" starttime="20250806 13:23:40.490" endtime="20250806 13:23:46.885"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20250806 13:23:46.886" endtime="20250806 13:23:46.906"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=//a[contains(text(),'Create your account')]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20250806 13:23:46.906" endtime="20250806 13:23:46.944"/>
+</kw>
+<kw name="Click Link" library="SeleniumLibrary">
+<arg>Create your account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<msg timestamp="20250806 13:23:46.945" level="INFO">Clicking link 'Create your account'.</msg>
+<status status="PASS" starttime="20250806 13:23:46.944" endtime="20250806 13:23:47.048"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<msg timestamp="20250806 13:23:57.371" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20250806 13:23:57.371" level="FAIL">Element 'id=email' not visible after 10 seconds.</msg>
+<status status="FAIL" starttime="20250806 13:23:47.049" endtime="20250806 13:23:57.374"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:23:57.374" endtime="20250806 13:23:57.374"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:23:57.374" endtime="20250806 13:23:57.374"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=confirm_password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:23:57.375" endtime="20250806 13:23:57.375"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//button[contains(text(),'Sign Up')]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:23:57.375" endtime="20250806 13:23:57.375"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>Account created successfully</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" starttime="20250806 13:23:57.375" endtime="20250806 13:23:57.375"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20250806 13:23:57.375" endtime="20250806 13:23:57.435"/>
+</kw>
+<doc>Test the complete sign up flow</doc>
+<tag>signup</tag>
+<tag>smoke</tag>
+<status status="FAIL" starttime="20250806 13:23:40.490" endtime="20250806 13:23:57.436">Element 'id=email' not visible after 10 seconds.</status>
+</test>
+<test id="s1-t2" name="TC002: Verify Sign Up With Invalid Email" line="30">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20250806 13:23:57.440" level="INFO">Opening browser 'chrome' to base url 'https://channelbay.estoreautomate.com'.</msg>
+<status status="PASS" starttime="20250806 13:23:57.439" endtime="20250806 13:24:06.530"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20250806 13:24:06.532" endtime="20250806 13:24:06.552"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=//a[contains(text(),'Create your account')]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20250806 13:24:06.553" endtime="20250806 13:24:06.617"/>
+</kw>
+<kw name="Click Link" library="SeleniumLibrary">
+<arg>Create your account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<msg timestamp="20250806 13:24:06.619" level="INFO">Clicking link 'Create your account'.</msg>
+<status status="PASS" starttime="20250806 13:24:06.618" endtime="20250806 13:24:06.764"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<msg timestamp="20250806 13:24:17.086" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20250806 13:24:17.087" level="FAIL">Element 'id=email' not visible after 10 seconds.</msg>
+<status status="FAIL" starttime="20250806 13:24:06.764" endtime="20250806 13:24:17.087"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>invalid-email</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:17.087" endtime="20250806 13:24:17.087"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:17.087" endtime="20250806 13:24:17.087"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=confirm_password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:17.087" endtime="20250806 13:24:17.087"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//button[contains(text(),'Sign Up')]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:17.088" endtime="20250806 13:24:17.088"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>Invalid email format</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:17.088" endtime="20250806 13:24:17.088"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20250806 13:24:17.088" endtime="20250806 13:24:17.148"/>
+</kw>
+<doc>Test sign up with invalid email format</doc>
+<tag>negative</tag>
+<tag>signup</tag>
+<status status="FAIL" starttime="20250806 13:23:57.437" endtime="20250806 13:24:17.148">Element 'id=email' not visible after 10 seconds.</status>
+</test>
+<test id="s1-t3" name="TC003: Verify Sign Up With Weak Password" line="45">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20250806 13:24:17.152" level="INFO">Opening browser 'chrome' to base url 'https://channelbay.estoreautomate.com'.</msg>
+<status status="PASS" starttime="20250806 13:24:17.151" endtime="20250806 13:24:23.746"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20250806 13:24:23.748" endtime="20250806 13:24:23.770"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=//a[contains(text(),'Create your account')]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20250806 13:24:23.771" endtime="20250806 13:24:23.832"/>
+</kw>
+<kw name="Click Link" library="SeleniumLibrary">
+<arg>Create your account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<msg timestamp="20250806 13:24:23.833" level="INFO">Clicking link 'Create your account'.</msg>
+<status status="PASS" starttime="20250806 13:24:23.833" endtime="20250806 13:24:23.973"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<msg timestamp="20250806 13:24:34.218" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20250806 13:24:34.218" level="FAIL">Element 'id=email' not visible after 10 seconds.</msg>
+<status status="FAIL" starttime="20250806 13:24:23.974" endtime="20250806 13:24:34.218"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:34.219" endtime="20250806 13:24:34.219"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>123</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:34.219" endtime="20250806 13:24:34.219"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=confirm_password</arg>
+<arg>123</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:34.219" endtime="20250806 13:24:34.219"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//button[contains(text(),'Sign Up')]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:34.219" endtime="20250806 13:24:34.219"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>Password too weak</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" starttime="20250806 13:24:34.219" endtime="20250806 13:24:34.219"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20250806 13:24:34.220" endtime="20250806 13:24:34.283"/>
+</kw>
+<doc>Test sign up with weak password</doc>
+<tag>negative</tag>
+<tag>signup</tag>
+<status status="FAIL" starttime="20250806 13:24:17.149" endtime="20250806 13:24:34.283">Element 'id=email' not visible after 10 seconds.</status>
+</test>
+<doc>Sign up flow test cases</doc>
+<status status="FAIL" starttime="20250806 13:23:40.311" endtime="20250806 13:24:34.285"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="2" skip="0">negative</stat>
+<stat pass="0" fail="3" skip="0">signup</stat>
+<stat pass="0" fail="1" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat pass="0" fail="3" skip="0" id="s1" name="sign_up_flow on channelbay.estoreautomate.com">sign_up_flow on channelbay.estoreautomate.com</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

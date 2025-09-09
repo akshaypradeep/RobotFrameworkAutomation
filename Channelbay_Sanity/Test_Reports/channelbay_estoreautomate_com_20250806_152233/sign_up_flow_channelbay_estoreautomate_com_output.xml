@@ -1,0 +1,400 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.1.1 (Python 3.7.17 on linux)" generated="20250806 15:22:33.741" rpa="false" schemaversion="4">
+<suite id="s1" name="sign_up_flow on channelbay.estoreautomate.com" source="/home/akshay/PycharmProjects/pythonProject2/Channelbay_Sanity/Signup/sign_up_flow.robot">
+<test id="s1-t1" name="TC001: Verify Sign Up Flow" line="15">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20250806 15:22:33.930" level="INFO">Opening browser 'chrome' to base url 'https://channelbay.estoreautomate.com'.</msg>
+<status status="PASS" starttime="20250806 15:22:33.929" endtime="20250806 15:22:49.546"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" starttime="20250806 15:22:49.547" endtime="20250806 15:22:49.567"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=//a[contains(text(),'Create your account')]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" starttime="20250806 15:22:49.567" endtime="20250806 15:22:49.626"/>
+</kw>
+<kw name="Click Link" library="SeleniumLibrary">
+<arg>Create your account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<msg timestamp="20250806 15:22:49.628" level="INFO">Clicking link 'Create your account'.</msg>
+<status status="PASS" starttime="20250806 15:22:49.627" endtime="20250806 15:22:49.751"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<msg timestamp="20250806 15:23:00.067" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg timestamp="20250806 15:23:00.067" level="FAIL">Element 'id=email' not visible after 10 seconds.</msg>
+<status status="FAIL" starttime="20250806 15:22:49.751" endtime="20250806 15:23:00.068"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:00.068" endtime="20250806 15:23:00.068"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:00.069" endtime="20250806 15:23:00.069"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=confirm_password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:00.069" endtime="20250806 15:23:00.069"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//button[contains(text(),'Sign Up')]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:00.069" endtime="20250806 15:23:00.069"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>Account created successfully</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:00.069" endtime="20250806 15:23:00.069"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20250806 15:23:00.070" endtime="20250806 15:23:00.130"/>
+</kw>
+<doc>Test the complete sign up flow</doc>
+<tag>signup</tag>
+<tag>smoke</tag>
+<status status="FAIL" starttime="20250806 15:22:33.929" endtime="20250806 15:23:00.130">Element 'id=email' not visible after 10 seconds.</status>
+</test>
+<test id="s1-t2" name="TC002: Verify Sign Up With Invalid Email" line="30">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20250806 15:23:00.131" level="INFO">Opening browser 'chrome' to base url 'https://channelbay.estoreautomate.com'.</msg>
+<status status="PASS" starttime="20250806 15:23:00.131" endtime="20250806 15:23:03.251"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<msg timestamp="20250806 15:23:03.278" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=136.0.7103.113)
+Stacktrace:
+#0 0x57b9350fb71a &lt;unknown&gt;
+#1 0x57b934b9e0a0 &lt;unknown&gt;
+#2 0x57b934b73310 &lt;unknown&gt;
+#3 0x57b934c1dae8 &lt;unknown&gt;
+#4 0x57b934c3ac3c &lt;unknown&gt;
+#5 0x57b934c15173 &lt;unknown&gt;
+#6 0x57b934be1d4b &lt;unknown&gt;
+#7 0x57b934be29b1 &lt;unknown&gt;
+#8 0x57b9350c08cb &lt;unknown&gt;
+#9 0x57b9350c47ca &lt;unknown&gt;
+#10 0x57b9350a8622 &lt;unknown&gt;
+#11 0x57b9350c5354 &lt;unknown&gt;
+#12 0x57b93508d45f &lt;unknown&gt;
+#13 0x57b9350e94f8 &lt;unknown&gt;
+#14 0x57b9350e96d6 &lt;unknown&gt;
+#15 0x57b9350fa586 &lt;unknown&gt;
+#16 0x741400a94ac3 &lt;unknown&gt;
+</msg>
+<msg timestamp="20250806 15:23:03.279" level="FAIL">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=136.0.7103.113)
+Stacktrace:
+#0 0x57b9350fb71a &lt;unknown&gt;
+#1 0x57b934b9e0a0 &lt;unknown&gt;
+#2 0x57b934b73310 &lt;unknown&gt;
+#3 0x57b934c1dae8 &lt;unknown&gt;
+#4 0x57b934c3ac3c &lt;unknown&gt;
+#5 0x57b934c15173 &lt;unknown&gt;
+#6 0x57b934be1d4b &lt;unknown&gt;
+#7 0x57b934be29b1 &lt;unknown&gt;
+#8 0x57b9350c08cb &lt;unknown&gt;
+#9 0x57b9350c47ca &lt;unknown&gt;
+#10 0x57b9350a8622 &lt;unknown&gt;
+#11 0x57b9350c5354 &lt;unknown&gt;
+#12 0x57b93508d45f &lt;unknown&gt;
+#13 0x57b9350e94f8 &lt;unknown&gt;
+#14 0x57b9350e96d6 &lt;unknown&gt;
+#15 0x57b9350fa586 &lt;unknown&gt;
+#16 0x741400a94ac3 &lt;unknown&gt;
+</msg>
+<status status="FAIL" starttime="20250806 15:23:03.253" endtime="20250806 15:23:03.283"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=//a[contains(text(),'Create your account')]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:03.283" endtime="20250806 15:23:03.283"/>
+</kw>
+<kw name="Click Link" library="SeleniumLibrary">
+<arg>Create your account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:03.284" endtime="20250806 15:23:03.284"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:03.284" endtime="20250806 15:23:03.284"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>invalid-email</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:03.284" endtime="20250806 15:23:03.285"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:03.285" endtime="20250806 15:23:03.285"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=confirm_password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:03.285" endtime="20250806 15:23:03.285"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//button[contains(text(),'Sign Up')]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:03.285" endtime="20250806 15:23:03.285"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>Invalid email format</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:03.285" endtime="20250806 15:23:03.285"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20250806 15:23:03.285" endtime="20250806 15:23:03.352"/>
+</kw>
+<doc>Test sign up with invalid email format</doc>
+<tag>negative</tag>
+<tag>signup</tag>
+<status status="FAIL" starttime="20250806 15:23:00.130" endtime="20250806 15:23:03.352">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=136.0.7103.113)
+Stacktrace:
+#0 0x57b9350fb71a &lt;unknown&gt;
+#1 0x57b934b9e0a0 &lt;unknown&gt;
+#2 0x57b934b73310 &lt;unknown&gt;
+#3 0x57b934c1dae8 &lt;unknown&gt;
+#4 0x57b934c3ac3c &lt;unknown&gt;
+#5 0x57b934c15173 &lt;unknown&gt;
+#6 0x57b934be1d4b &lt;unknown&gt;
+#7 0x57b934be29b1 &lt;unknown&gt;
+#8 0x57b9350c08cb &lt;unknown&gt;
+#9 0x57b9350c47ca &lt;unknown&gt;
+#10 0x57b9350a8622 &lt;unknown&gt;
+#11 0x57b9350c5354 &lt;unknown&gt;
+#12 0x57b93508d45f &lt;unknown&gt;
+#13 0x57b9350e94f8 &lt;unknown&gt;
+#14 0x57b9350e96d6 &lt;unknown&gt;
+#15 0x57b9350fa586 &lt;unknown&gt;
+#16 0x741400a94ac3 &lt;unknown&gt;
+</status>
+</test>
+<test id="s1-t3" name="TC003: Verify Sign Up With Weak Password" line="45">
+<kw name="Open Browser" library="SeleniumLibrary">
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<msg timestamp="20250806 15:23:03.357" level="INFO">Opening browser 'chrome' to base url 'https://channelbay.estoreautomate.com'.</msg>
+<status status="PASS" starttime="20250806 15:23:03.355" endtime="20250806 15:23:07.677"/>
+</kw>
+<kw name="Maximize Browser Window" library="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<msg timestamp="20250806 15:23:07.693" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=136.0.7103.113)
+Stacktrace:
+#0 0x58dcbae9971a &lt;unknown&gt;
+#1 0x58dcba93c0a0 &lt;unknown&gt;
+#2 0x58dcba911310 &lt;unknown&gt;
+#3 0x58dcba9bbae8 &lt;unknown&gt;
+#4 0x58dcba9d8c3c &lt;unknown&gt;
+#5 0x58dcba9b3173 &lt;unknown&gt;
+#6 0x58dcba97fd4b &lt;unknown&gt;
+#7 0x58dcba9809b1 &lt;unknown&gt;
+#8 0x58dcbae5e8cb &lt;unknown&gt;
+#9 0x58dcbae627ca &lt;unknown&gt;
+#10 0x58dcbae46622 &lt;unknown&gt;
+#11 0x58dcbae63354 &lt;unknown&gt;
+#12 0x58dcbae2b45f &lt;unknown&gt;
+#13 0x58dcbae874f8 &lt;unknown&gt;
+#14 0x58dcbae876d6 &lt;unknown&gt;
+#15 0x58dcbae98586 &lt;unknown&gt;
+#16 0x7c89eb694ac3 &lt;unknown&gt;
+</msg>
+<msg timestamp="20250806 15:23:07.694" level="FAIL">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=136.0.7103.113)
+Stacktrace:
+#0 0x58dcbae9971a &lt;unknown&gt;
+#1 0x58dcba93c0a0 &lt;unknown&gt;
+#2 0x58dcba911310 &lt;unknown&gt;
+#3 0x58dcba9bbae8 &lt;unknown&gt;
+#4 0x58dcba9d8c3c &lt;unknown&gt;
+#5 0x58dcba9b3173 &lt;unknown&gt;
+#6 0x58dcba97fd4b &lt;unknown&gt;
+#7 0x58dcba9809b1 &lt;unknown&gt;
+#8 0x58dcbae5e8cb &lt;unknown&gt;
+#9 0x58dcbae627ca &lt;unknown&gt;
+#10 0x58dcbae46622 &lt;unknown&gt;
+#11 0x58dcbae63354 &lt;unknown&gt;
+#12 0x58dcbae2b45f &lt;unknown&gt;
+#13 0x58dcbae874f8 &lt;unknown&gt;
+#14 0x58dcbae876d6 &lt;unknown&gt;
+#15 0x58dcbae98586 &lt;unknown&gt;
+#16 0x7c89eb694ac3 &lt;unknown&gt;
+</msg>
+<status status="FAIL" starttime="20250806 15:23:07.678" endtime="20250806 15:23:07.695"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>xpath=//a[contains(text(),'Create your account')]</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:07.695" endtime="20250806 15:23:07.695"/>
+</kw>
+<kw name="Click Link" library="SeleniumLibrary">
+<arg>Create your account</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:07.696" endtime="20250806 15:23:07.696"/>
+</kw>
+<kw name="Wait Until Element Is Visible" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:07.696" endtime="20250806 15:23:07.696"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=email</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:07.696" endtime="20250806 15:23:07.696"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=password</arg>
+<arg>123</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:07.696" endtime="20250806 15:23:07.696"/>
+</kw>
+<kw name="Input Text" library="SeleniumLibrary">
+<arg>id=confirm_password</arg>
+<arg>123</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:07.697" endtime="20250806 15:23:07.697"/>
+</kw>
+<kw name="Click Button" library="SeleniumLibrary">
+<arg>xpath=//button[contains(text(),'Sign Up')]</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:07.697" endtime="20250806 15:23:07.697"/>
+</kw>
+<kw name="Wait Until Page Contains" library="SeleniumLibrary">
+<arg>Password too weak</arg>
+<arg>10s</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="NOT RUN" starttime="20250806 15:23:07.697" endtime="20250806 15:23:07.697"/>
+</kw>
+<kw name="Close Browser" library="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" starttime="20250806 15:23:07.698" endtime="20250806 15:23:07.764"/>
+</kw>
+<doc>Test sign up with weak password</doc>
+<tag>negative</tag>
+<tag>signup</tag>
+<status status="FAIL" starttime="20250806 15:23:03.354" endtime="20250806 15:23:07.765">NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=136.0.7103.113)
+Stacktrace:
+#0 0x58dcbae9971a &lt;unknown&gt;
+#1 0x58dcba93c0a0 &lt;unknown&gt;
+#2 0x58dcba911310 &lt;unknown&gt;
+#3 0x58dcba9bbae8 &lt;unknown&gt;
+#4 0x58dcba9d8c3c &lt;unknown&gt;
+#5 0x58dcba9b3173 &lt;unknown&gt;
+#6 0x58dcba97fd4b &lt;unknown&gt;
+#7 0x58dcba9809b1 &lt;unknown&gt;
+#8 0x58dcbae5e8cb &lt;unknown&gt;
+#9 0x58dcbae627ca &lt;unknown&gt;
+#10 0x58dcbae46622 &lt;unknown&gt;
+#11 0x58dcbae63354 &lt;unknown&gt;
+#12 0x58dcbae2b45f &lt;unknown&gt;
+#13 0x58dcbae874f8 &lt;unknown&gt;
+#14 0x58dcbae876d6 &lt;unknown&gt;
+#15 0x58dcbae98586 &lt;unknown&gt;
+#16 0x7c89eb694ac3 &lt;unknown&gt;
+</status>
+</test>
+<doc>Sign up flow test cases</doc>
+<status status="FAIL" starttime="20250806 15:22:33.741" endtime="20250806 15:23:07.768"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="2" skip="0">negative</stat>
+<stat pass="0" fail="3" skip="0">signup</stat>
+<stat pass="0" fail="1" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat pass="0" fail="3" skip="0" id="s1" name="sign_up_flow on channelbay.estoreautomate.com">sign_up_flow on channelbay.estoreautomate.com</stat>
+</suite>
+</statistics>
+<errors>
+<msg timestamp="20250806 15:23:03.278" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=136.0.7103.113)
+Stacktrace:
+#0 0x57b9350fb71a &lt;unknown&gt;
+#1 0x57b934b9e0a0 &lt;unknown&gt;
+#2 0x57b934b73310 &lt;unknown&gt;
+#3 0x57b934c1dae8 &lt;unknown&gt;
+#4 0x57b934c3ac3c &lt;unknown&gt;
+#5 0x57b934c15173 &lt;unknown&gt;
+#6 0x57b934be1d4b &lt;unknown&gt;
+#7 0x57b934be29b1 &lt;unknown&gt;
+#8 0x57b9350c08cb &lt;unknown&gt;
+#9 0x57b9350c47ca &lt;unknown&gt;
+#10 0x57b9350a8622 &lt;unknown&gt;
+#11 0x57b9350c5354 &lt;unknown&gt;
+#12 0x57b93508d45f &lt;unknown&gt;
+#13 0x57b9350e94f8 &lt;unknown&gt;
+#14 0x57b9350e96d6 &lt;unknown&gt;
+#15 0x57b9350fa586 &lt;unknown&gt;
+#16 0x741400a94ac3 &lt;unknown&gt;
+</msg>
+<msg timestamp="20250806 15:23:07.693" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=136.0.7103.113)
+Stacktrace:
+#0 0x58dcbae9971a &lt;unknown&gt;
+#1 0x58dcba93c0a0 &lt;unknown&gt;
+#2 0x58dcba911310 &lt;unknown&gt;
+#3 0x58dcba9bbae8 &lt;unknown&gt;
+#4 0x58dcba9d8c3c &lt;unknown&gt;
+#5 0x58dcba9b3173 &lt;unknown&gt;
+#6 0x58dcba97fd4b &lt;unknown&gt;
+#7 0x58dcba9809b1 &lt;unknown&gt;
+#8 0x58dcbae5e8cb &lt;unknown&gt;
+#9 0x58dcbae627ca &lt;unknown&gt;
+#10 0x58dcbae46622 &lt;unknown&gt;
+#11 0x58dcbae63354 &lt;unknown&gt;
+#12 0x58dcbae2b45f &lt;unknown&gt;
+#13 0x58dcbae874f8 &lt;unknown&gt;
+#14 0x58dcbae876d6 &lt;unknown&gt;
+#15 0x58dcbae98586 &lt;unknown&gt;
+#16 0x7c89eb694ac3 &lt;unknown&gt;
+</msg>
+</errors>
+</robot>

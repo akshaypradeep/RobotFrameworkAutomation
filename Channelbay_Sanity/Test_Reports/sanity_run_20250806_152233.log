@@ -1,0 +1,15 @@
+2025-08-06 15:22:33,628 - INFO - ============================================================
+2025-08-06 15:22:33,628 - INFO - STARTING DAILY SANITY TEST AUTOMATION
+2025-08-06 15:22:33,628 - INFO - ============================================================
+2025-08-06 15:22:33,628 - INFO - Timestamp: 2025-08-06 15:22:33
+2025-08-06 15:22:33,628 - INFO - Environments: ['channelbay.estoreautomate.com', 'channelbay2.estoreautomate.com', 'app.channelbay.io', 'prodtest.channelbay.io']
+2025-08-06 15:22:33,628 - INFO - Test files: 11 test suites
+2025-08-06 15:22:33,628 - INFO - Total expected test runs: 44
+2025-08-06 15:22:33,628 - INFO - 
+==================================================
+2025-08-06 15:22:33,628 - INFO - ENVIRONMENT: channelbay.estoreautomate.com
+2025-08-06 15:22:33,628 - INFO - URL: https://channelbay.estoreautomate.com
+2025-08-06 15:22:33,628 - INFO - ==================================================
+2025-08-06 15:22:33,628 - INFO - Running TC_001: sign_up_flow on channelbay.estoreautomate.com
+2025-08-06 15:23:07,827 - INFO - ✗ TC_001: FAIL
+2025-08-06 15:23:07,827 - INFO - Running TC_002: Verify_all_modules on channelbay.estoreautomate.com
